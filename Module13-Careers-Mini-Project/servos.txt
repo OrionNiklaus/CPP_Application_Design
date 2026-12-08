@@ -1,0 +1,9 @@
+# model torque_kgcm speed_s_per_60deg weight_g voltage_v
+# typical datasheet values; check your servo's own datasheet before relying on them
+SG90 1.8 0.1 9 4.8
+MG90S 2.2 0.08 13.4 6
+HS-645MG 9.6 0.2 55 6
+MG996R 11 0.14 55 6
+LX-16A 17 0.16 52 7.4
+DS3218 21.5 0.16 60 6.8
+DS3225 25 0.13 60 6.8
